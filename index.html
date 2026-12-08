@@ -1,448 +1,1216 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Adesoji Babajide | Full Stack Developer</title>
-
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/responsive.css">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-</head>
-
-<body>
-
-<div id="loader"></div>
-
-<header>
-
-<nav>
-
-<div class="logo">
-
-<h2>BlackJid.</h2>
-
-</div>
-
-<ul class="nav-links">
-
-<li><a href="#home">Home</a></li>
-
-<li><a href="#about">About</a></li>
-
-<li><a href="#skills">Skills</a></li>
-
-<li><a href="#projects">Projects</a></li>
-
-<li><a href="#experience">Experience</a></li>
-
-<li><a href="#contact">Contact</a></li>
-
-</ul>
-
-<div class="nav-icons">
-
-<button id="theme-toggle">
-<i class="fas fa-moon"></i>
-</button>
-
-<div class="menu-btn">
-<i class="fas fa-bars"></i>
-</div>
-
-</div>
-
-</nav>
-
-</header>
-
-<!-- HERO -->
-
-<section id="home" class="hero">
-
-<div class="hero-content fade">
-
-<h1>
-
-Hi, I'm
-
-<span>Adesoji Babajide</span>
-
-</h1>
-
-<h2>
-
-<span id="typing"></span>
-
-</h2>
-
-<p>
-
-I build beautiful, responsive and scalable web applications using modern technologies.
-
-</p>
-
-<div class="hero-buttons">
-
-<a href="#projects" class="btn">
-
-View Projects
-
-</a>
-
-<a href="assets/cv/Adesoji_Babajide_CV.pdf"
-
-download
-
-class="btn btn-outline">
-
-Download CV
-
-</a>
-
-</div>
-
-</div>
-
-<div class="hero-image fade">
-
-<img src="assets/images/profile.jpeg" alt="Profile">
-
-</div>
-
-</section>
-
-<!-- ABOUT -->
-
-<section id="about">
-
-<h2 class="section-title">
-
-About Me
-
-</h2>
-
-<div class="about-container">
-
-<div>
-
-<h3>Full Stack Developer</h3>
-
-<p>
-
-Motivated Full Stack Developer with a B.Sc. in Microbiology from the University of Benin and a Full Stack Development Certification from New Horizons.
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- Logo -->
+        <a href="#home" class="logo"> BLACKJID</a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#home" class="active"> Home </a>
+
+          <a href="#about"> About </a>
+
+          <a href="#skills"> Skills </a>
+
+          <a href="#services"> Services </a>
+
+          <a href="#projects"> Projects </a>
+
+          <a href="#resume"> Resume </a>
+
+          <a href="#contact"> Contact </a>
+        </nav>
+
+        <a href="#contact" class="nav-contact"> Contact Me </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-container">
+          <!-- HERO CONTENT -->
+          <div class="hero-content">
+            <p class="hero-intro">HELLO, I'M</p>
+
+            <h1>
+              Hi, I'm
+              <span>Adesoji Babajide</span>
+            </h1>
+
+            <h2>
+              <span id="typing"></span>
+            </h2>
+
+            <p class="hero-description">
+              I design and build modern, responsive and user-friendly digital
+              experiences. From frontend development to backend systems, REST
+              APIs and API testing, I turn ideas into functional web
+              applications.
+            </p>
+
+            <!-- BUTTONS -->
+            <div class="hero-buttons">
+              <a href="#projects" class="hero-btn primary-btn">
+                View My Projects
+              </a>
+
+              <a href="#contact" class="hero-btn secondary-btn"> Let's Talk </a>
+            </div>
+
+            <!-- SOCIAL LINKS -->
+            <div class="hero-socials">
+              <a href="https://github.com/blackjid1" aria-label="GitHub" title="GitHub">
+                GH
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/babajide-adesoji-baa121406?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+              >
+                IN
+              </a>
+
+              <a
+                href="mailto:adesoji@gmail.com"
+                aria-label="Email"
+                title="Email"
+              >
+                &#9993;
+              </a>
+            </div>
+          </div>
+
+          <!-- HERO IMAGE / VISUAL -->
+          <div class="hero-visual">
+            <div class="hero-circle"></div>
+
+            <div class="profile-card">
+              <div class="profile-placeholder">
+                <img
+                  src="images/WhatsApp Image 2026-12-08 at 4.47.21 PM.jpeg"
+                  alt="Adesoji babajide"
+                />
+              </div>
+            </div>
+
+            <!-- FLOATING SKILL CARD -->
+            <div class="floating-card card-one">
+              <span>&lt;/&gt;</span>
+
+              <p>Full-Stack</p>
+            </div>
+
+            <!-- FLOATING SKILL CARD -->
+           
+            </div>
+          </div>
+        </div>
+
+        <!-- SCROLL INDICATOR -->
+        <div class="scroll-indicator">
+          <span></span>
+
+          Scroll to explore
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="about-container">
+          <!-- =================================
+                                            ABOUT IMAGE
+                                        ================================== -->
+
+          <div class="about-image">
+            <div class="about-image-box">
+              <img
+                src="images/WhatsApp Image 2026-12-08 at 4.47.21 PM.jpeg"
+                alt="Adesoji Babajide"
+              />
+            </div>
+
+            <!-- Experience Badge -->
+
+            <div class="about-experience">
+              <strong>02+</strong>
+
+              <span> Years Learning & Building </span>
+            </div>
+          </div>
+
+          <!-- =================================
+                                            ABOUT CONTENT
+                                        ================================== -->
+
+          <div class="about-content">
+            <p class="section-label">ABOUT ME</p>
+
+            <h2>
+              I Build Digital
+              <span>Experiences</span>
+            </h2>
+
+            <p>
+              I'm <strong>Adesoji Babajide</strong>, a Full-Stack Developer passionate about
+              creating modern, responsive and user-friendly web applications.
+            </p>
+
+            <p>
+              I work across both frontend and backend development, turning ideas
+              into functional digital products with clean code, responsive
+              interfaces and reliable application functionality.
+            </p>
+
+          
+
+            <!-- =================================
+                                                ABOUT INFORMATION
+                                            ================================== -->
+
+            <div class="about-info">
+              <div class="info-item">
+                <span>Name</span>
+
+                <strong> Adesoji Babajide </strong>
+              </div>
+
+              <div class="info-item">
+                <span>Role</span>
+
+                <strong> Full-Stack Developer </strong>
+              </div>
+
+            
+
+              <div class="info-item">
+                <span>Tools</span>
+
+                <strong> Postman & Git </strong>
+              </div>
+
+              <div class="info-item">
+                <span>Focus</span>
+
+                <strong> Web Development </strong>
+              </div>
+            </div>
+
+            <!-- =================================
+                                                BUTTONS
+                                            ================================== -->
+
+            <div class="about-buttons">
+              <a href="#resume" class="about-btn"> View My Resume </a>
+
+              <a href="#contact" class="about-btn about-btn-outline">
+                Let's Talk
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills-section" id="skills">
+        <div class="skills-container">
+          <!-- SECTION HEADING -->
+
+          <div class="skills-heading">
+            <p class="section-label">MY SKILLS</p>
+
+            <h2>
+              Technologies I
+              <span>Work With</span>
+            </h2>
+
+            <p>
+              I combine development and design skills to create modern,
+              responsive and user-friendly digital experiences from concept to
+              completion.
+            </p>
+          </div>
+
+          <!-- SKILLS -->
+
+          <div class="skills-content">
+            <!-- FRONTEND -->
+
+            <div class="skills-group">
+              <div class="skills-group-title">
+                <span>&lt;/&gt;</span>
+                Frontend Development
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>HTML5</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="95%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>CSS3</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="90%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>JavaScript</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="85%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>React.js</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="80%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>Tailwind CSS</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="80%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>TypeScript</span>
+                  <span>30%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="30%"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- BACKEND -->
+
+            <div class="skills-group">
+              <div class="skills-group-title">
+                <span>01</span>
+                Backend Development
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>Node.js</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="75%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>Express.js</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="75%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>MongoDB</span>
+                  <span>70%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="70%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>REST API</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="80%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>Postman</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="80%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>Next.js</span>
+                  <span>30%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="30%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>XAMPP (Apache & MySQL)</span>
+                  <span>70%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="70%"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- UI/UX DESIGN -->
+
+           
+
+            <!-- TOOLS -->
+
+            <div class="skills-group">
+              <div class="skills-group-title">
+                <span>⚙</span>
+                Tools & Workflow
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>Git</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="80%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>GitHub</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="80%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>Postman</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="80%"></span>
+                </div>
+              </div>
+
+              <div class="skill">
+                <div class="skill-info">
+                  <span>VS Code</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar">
+                  <span class="skill-progress" data-width="90%"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TECHNOLOGY CARDS -->
+
+          <div class="technology-list">
+            <div class="technology-card">
+              <strong>HTML5</strong>
+              <span>Frontend</span>
+            </div>
+
+            <div class="technology-card">
+              <strong>CSS3</strong>
+              <span>Styling</span>
+            </div>
+
+            <div class="technology-card">
+              <strong>JavaScript</strong>
+              <span>Programming</span>
+            </div>
+
+            <div class="technology-card">
+              <strong>React</strong>
+              <span>Frontend</span>
+            </div>
+
+            <div class="technology-card">
+              <strong>Node.js</strong>
+              <span>Backend</span>
+            </div>
+
+            <div class="technology-card">
+              <strong>MongoDB</strong>
+              <span>Database</span>
+            </div>
+
+            <div class="technology-card">
+              <strong>XAMPP</strong>
+              <span>Local Development</span>
+            </div>
+
+          
+            <div class="technology-card">
+              <strong>Postman</strong>
+              <span>API Testing</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services-section" id="services">
+        <div class="services-container">
+          <!-- SECTION HEADING -->
+          <div class="services-heading">
+            <p class="section-label">WHAT I DO</p>
+
+            <h2>Services I <span>Provide</span></h2>
+
+            <p>
+              I combine development and design to create functional, responsive
+              and user-friendly digital experiences.
+            </p>
+          </div>
+
+          <!-- SERVICES GRID -->
+          <div class="services-grid">
+            <!-- SERVICE 1 -->
+            <article class="service-card">
+              <div class="service-number">01</div>
+
+              <div class="service-icon">&lt;/&gt;</div>
+
+              <h3>Frontend Development</h3>
+
+              <p>
+                I build responsive and interactive websites using HTML, CSS,
+                JavaScript and React with a strong focus on clean user
+                interfaces.
+              </p>
+
+              <div class="service-tools">HTML · CSS · JavaScript · React</div>
+            </article>
+
+            <!-- SERVICE 2 -->
+            <article class="service-card">
+              <div class="service-number">02</div>
+
+              <div class="service-icon">FS</div>
+
+              <h3>Full-Stack Development</h3>
+
+              <p>
+                I develop complete web applications, connecting modern frontend
+                interfaces with functional backend systems and databases.
+              </p>
+
+              <div class="service-tools">Node.js · Express.js · MongoDB</div>
+            </article>
+
+            <!-- SERVICE 3 -->
+          
+
+            <!-- SERVICE 4 -->
+            <article class="service-card">
+              <div class="service-number">04</div>
+
+              <div class="service-icon">API</div>
+
+              <h3>API Development</h3>
+
+              <p>
+                I create and integrate REST APIs that allow applications to
+                communicate with backend services and databases.
+              </p>
+
+              <div class="service-tools">REST API · Express.js · Postman</div>
+            </article>
+
+            <!-- SERVICE 5 -->
+            <article class="service-card">
+              <div class="service-number">05</div>
+
+              <div class="service-icon">RWD</div>
+
+              <h3>Responsive Web Design</h3>
+
+              <p>
+                I create websites that adapt smoothly to desktops, tablets and
+                mobile devices while maintaining a consistent user experience.
+              </p>
+
+              <div class="service-tools">Mobile · Tablet · Desktop</div>
+            </article>
+
+            <!-- SERVICE 6 -->
+            <article class="service-card">
+              <div class="service-number">06</div>
+
+              <div class="service-icon">↗</div>
+
+              <h3>Website Redesign</h3>
+
+              <p>
+                I improve existing websites by enhancing their visual design,
+                responsiveness, usability and overall user experience.
+              </p>
+
+              <div class="service-tools">
+                UI Improvement · UX · Responsive Design
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projects">
+        <div class="projects-container">
+          <!-- SECTION HEADING -->
+          <div class="projects-heading">
+            <div>
+              <p class="section-label">MY WORK</p>
+
+              <h2>Featured <span>Projects</span></h2>
+            </div>
+
+            <p>
+              A selection of projects I've built while developing my skills in
+              frontend development, full-stack development and UI/UX design.
+            </p>
+          </div>
+
+          <!-- PROJECT GRID -->
+          <div class="projects-grid">
+            <!-- =========================================
+                                                PROJECT 1 — coffee
+                                            ========================================== -->
+            <article class="project-card">
+              <div class="project-image">
+                <img src="images/coffee.png" alt="Coffee Website" />
+
+                <div class="project-overlay">
+                  <a
+                    href="https://blackjid1.github.io/coffee/"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View Project ↗
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <div class="project-top">
+                  <span class="project-category"> FRONTEND </span>
+
+                  <span class="project-number"> 01 </span>
+                </div>
+
+                <h3>Coffee Website</h3>
+
+                <p>
+                  A responsive coffee website built with HTML, CSS and
+                  JavaScript, featuring a modern interface, interactive
+                  navigation and engaging visual sections.
+                </p>
+
+                <div class="project-tech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- =========================================
+                                                PROJECT 2 — CALCULATOR
+                                            ========================================== -->
+
+            <article class="project-card">
+              <div class="project-image">
+                <img src="images/Screenshot 2026-12-08 164502.png" alt="pig game" />
+
+                <div class="project-overlay">
+                  <a
+                    href="https://blackjid1.github.io/nelson-pig-game/"
+                    class="project-link"
+                    target="_blank"
+                  >
+                    View Project ↗
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <div class="project-top">
+                  <span class="project-category"> JAVASCRIPT </span>
+
+                  <span class="project-number"> 02 </span>
+                </div>
+
+                <h3>Pig game</h3>
+
+                <p>
+                  A functional and Interactive JavaScript Dice Game.
+                </p>
+
+                <div class="project-tech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- =========================================
+                                                PROJECT 3 — IMAGE GALLERY
+                                            ========================================== -->
+
+            <article class="project-card">
+              <div class="project-image">
+                <img src="images/Screenshot 2026-12-08 164525.png" alt="Image Gallery" />
+
+                <div class="project-overlay">
+                  <a
+                    href="https://blackjid1.github.io/nelson-guess-my-number/"
+                    class="project-link"
+                    target="_blank"
+                  >
+                    View Project ↗
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <div class="project-top">
+                  <span class="project-category"> FRONTEND </span>
+
+                  <span class="project-number"> 03 </span>
+                </div>
+
+                <h3>Guess My Number</h3>
+
+                <p>
+                  A responsive and Interactive JavaScript Number Guessing Game.
+                </p>
+
+                <div class="project-tech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- =========================================
+                                                    PROJECT 3 — SKINCARE PRODUCT API
+                                                ========================================== -->
+
+            <article class="project-card">
+              <div class="project-image">
+                <img src="images/Screenshot 2026-12-08 164435.png" alt="Tourism Website" />
+
+                <div class="project-overlay">
+                  <a
+                    href="https://blackjid1.github.io/nelson-tour/"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View Project ↗
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <div class="project-top">
+                  <span class="project-category"> FRONTEND </span>
+
+                  <span class="project-number"> 03 </span>
+                </div>
+
+                <h3>Tourism Website</h3>
+
+                <p>
+                  A frontend website with a responsive and interactive interface.
+                </p>
+
+                <div class="project-tech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+        
+                </div>
+              </div>
+            </article>
+
+            <!-- =========================================
+                                                    PROJECT 3 — hotel booking
+                                                ========================================== -->
+
+            <article class="project-card">
+              <div class="project-image">
+                <img src="images/Screenshot 2026-12-08 164340.png" alt="Bank Application" />
+
+                <div class="project-overlay">
+                  <a
+                    href="https://blackjid1.github.io/nelson-bank/"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View Project ↗
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <div class="project-top">
+                  <span class="project-category"> FRONTEND </span>
+
+                  <span class="project-number"> 03 </span>
+                </div>
+
+                <h3>Modern Bank</h3>
+
+                <p>
+                  A responsive Modern Banking with the following usernames and passwords us:js psw:1111,us:jd psw: 2222,us:stw psw:3333 to view any of the interface and check the functionalities. Can tranfer money, borrow loan etc.
+                </p>
+               
+
+                <div class="project-tech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+              
+                </div>
+              </div>
+            </article>
+
+            <!-- =========================================
+                                                PROJECT 5 — UI/UX PROJECT
+                                            ========================================== -->
+
+          
+            <!-- =========================================
+                                                ADD MORE PROJECTS
+                                            ========================================== -->
+
+            <article class="project-card project-add">
+              <div class="project-add-content">
+                <span class="add-icon"> + </span>
+
+                <h3>More Projects</h3>
+
+                <p>
+                  More projects will be added here as I continue building and
+                  exploring new technologies.
+                </p>
+
+                <a href="#contact" class="project-add-link"> Work With Me ↗ </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section" id="resume">
+        <div class="resume-container">
+          <!-- SECTION HEADING -->
+          <div class="resume-heading">
+            <p class="section-label">MY RESUME</p>
+
+            <h2>
+              My Education &
+              <span>Experience</span>
+            </h2>
+
+            <p>
+              A summary of my  professional training and
+              experience as a developer.
+            </p>
+          </div>
+
+          <!-- RESUME CONTENT -->
+          <div class="resume-content">
+            <!-- EDUCATION -->
+            <div class="resume-column">
+              <div class="resume-column-title">
+                <span>01</span>
+                Education
+              </div>
+
+              <div class="resume-item">
+                <div class="resume-year">2025— 2026</div>
+
+                <h3>Full Stack Developer</h3>
+
+                <h4>New Horizon</h4>
+
+                <p>
+                 A Full Stack Development Certification from New Horizons.
 
 Passionate about solving problems through technology and building responsive web applications.
-
-</p>
-
-</div>
-
-<div class="stats">
-
-<div class="card">
-
-<h2>6+</h2>
-
-<p>Projects</p>
-
-</div>
-
-<div class="card">
-
-<h2>10+</h2>
-
-<p>Technologies</p>
-
-</div>
-
-<div class="card">
-
-<h2>1</h2>
-
-<p>Certification</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- SKILLS -->
-
-<section id="skills">
-
-<h2 class="section-title">
-
-Technical Skills
-
-</h2>
-
-<div class="skills-grid">
-
-<div class="skill">HTML5</div>
-
-<div class="skill">CSS3</div>
-
-<div class="skill">JavaScript</div>
-
-<div class="skill">React</div>
-
-<div class="skill">Node.js</div>
-
-<div class="skill">Express.js</div>
-
-<div class="skill">MongoDB</div>
-
-<div class="skill">SQL</div>
-
-<div class="skill">Bootstrap</div>
-
-<div class="skill">Git</div>
-
-<div class="skill">GitHub</div>
-
-</div>
-
-</section>
-
-<!-- PROJECTS -->
-
-<section id="projects">
-
-<h2 class="section-title">
-
-Projects
-
-</h2>
-
-<div class="projects-grid">
-
-<!-- Project Card -->
-
-<div class="project-card">
-
-<h3>Nelson Pig Game</h3>
-
-<p>
-
-Interactive JavaScript Dice Game.
-
-</p>
-
-<a href="https://blackjid1.github.io/nelson-pig-game/" target="_blank">
-
-Live Demo
-
-</a>
-
-</div>
-
-<div class="project-card">
-
-<h3>Guess My Number</h3>
-
-<p>
-
-JavaScript Number Guessing Game.
-
-</p>
-
-<a href="https://blackjid1.github.io/nelson-guess-my-number/" target="_blank">
-
-Live Demo
-
-</a>
-
-</div>
-
-<div class="project-card">
-
-<h3>Nelson Tour</h3>
-
-<p>
-
-Responsive Tourism Website.
-
-</p>
-
-<a href="https://blackjid1.github.io/nelson-tour/" target="_blank">
-
-Live Demo
-
-</a>
-
-</div>
-
-<div class="project-card">
-
-<h3>Nelson Bank</h3>
-
-<p>
-
-Modern Banking UI.
-
-</p>
-
-<a href="https://blackjid1.github.io/nelson-bank/" target="_blank">
-
-Live Demo
-
-</a>
-
-</div>
-
-<div class="project-card">
-
-<h3>Nelson Modal</h3>
-
-<p>
-
-Responsive Modal Component.
-
-</p>
-
-<a href="https://blackjid1.github.io/nelson-modal/" target="_blank">
-
-Live Demo
-
-</a>
-
-</div>
-
-<div class="project-card">
-
-<h3>Mini Web</h3>
-
-<p>
-
-Responsive Mini Website.
-
-</p>
-
-<a href="https://blackjid1.github.io/mini_web/" target="_blank">
-
-Live Demo
-
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- EXPERIENCE -->
-
-<section id="experience">
-
-<h2 class="section-title">
-
-Experience
-
-</h2>
-
-<div class="timeline">
-
-<div class="timeline-item">
-
-<h3>
-
-Full Stack Development Tutor
-
-</h3>
-
-<h4>
-
-New Horizons
-
-</h4>
-
-<p>
-
-Taught students how to build interactive games using HTML, CSS and JavaScript while guiding them through practical coding exercises.
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- CONTACT -->
-
-<section id="contact">
-
-<h2 class="section-title">
-
-Contact Me
-
-</h2>
-
-<div class="contact-info">
-
-<p>
-
-<i class="fas fa-phone"></i>
-
-07031450973
-
-</p>
-
-<p>
-
-<i class="fas fa-envelope"></i>
-
-Adesojibabajide2000@gmail.com
-
-</p>
-
-<p>
-
-<i class="fab fa-github"></i>
-
-github.com/blackjid1
-
-</p>
-
-<p>
-
-<i class="fab fa-linkedin"></i>
-
-linkedin.com/in/babajide-adesoji-baa121406
-
-</p>
-
-</div>
-
-</section>
-
-<footer>
-
-<p>
-
-© 2026 Adesoji Babajide. All Rights Reserved.
-
-</p>
-
-</footer>
-
-<script src="js/typing.js"></script>
-<script src="js/darkmode.js"></script>
-<script src="js/script.js"></script>
-
-</body>
+                </p>
+              </div>
+
+              <div class="resume-item">
+                <div class="resume-year">2025-2026</div>
+
+                <h3>Full-Stack Web Development Training</h3>
+
+                <h4>New Horizons</h4>
+
+                <p>
+                  Training in modern web development technologies including
+                  HTML, CSS, JavaScript, React, Next.js, Node.js, Express.js and
+                  MongoDB.
+                </p>
+              </div>
+            </div>
+
+            <!-- EXPERIENCE / TRAINING -->
+            <div class="resume-column">
+              <div class="resume-column-title">
+                <span>02</span>
+                Experience & Training
+              </div>
+             
+              <div class="resume-item">
+                <div class="resume-year">2026</div>
+
+                <h3>GAMES DEVELOPMENT</h3>
+
+                <h4>New Horizon</h4>
+
+                <p>
+                 Taught students how to build interactive games using HTML, CSS and JavaScript while guiding them through practical coding exercises.
+                </p>
+              </div>
+
+            
+
+              <div class="resume-item">
+                <div class="resume-year">2026</div>
+
+                <h3>Web Development</h3>
+
+                <h4>Personal & Academic Projects</h4>
+
+                <p>
+                  Designed and developed responsive web applications while
+                  working with frontend technologies, backend services, REST
+                  APIs and databases.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- RESUME HIGHLIGHTS -->
+          <div class="resume-highlights">
+            <div class="resume-highlight">
+              <strong>02+</strong>
+              <span>Years Learning & Building</span>
+            </div>
+
+            <div class="resume-highlight">
+              <strong>10+</strong>
+              <span>Technologies</span>
+            </div>
+
+
+            <div class="resume-highlight">
+              <strong>Full-Stack</strong>
+              <span>Development</span>
+            </div>
+          </div>
+
+          <!-- DOWNLOAD RESUME -->
+          <div class="resume-action">
+            <a
+              href="Adesoji_Babajide_CV.pdf"
+              class="resume-btn"
+              download
+            >
+              Download My Resume
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-container">
+          <!-- CONTACT INTRO -->
+          <div class="contact-heading">
+            <p class="section-label">GET IN TOUCH</p>
+
+            <h2>
+              Let's Build Something
+              <span>Together</span>
+            </h2>
+
+            <p>
+              Have a project in mind, need a website, or want to discuss a
+              design idea? I'd love to hear from you.
+            </p>
+          </div>
+
+          <div class="contact-content">
+            <!-- CONTACT INFORMATION -->
+            <div class="contact-info">
+              <div class="contact-info-header">
+                <span class="contact-number">01</span>
+
+                <h3>Contact Information</h3>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">@</div>
+
+                <div>
+                  <span>Email</span>
+
+                  <a href="mailto:adesojibabajide2000@gmail.com">
+                    adesojibabajide2000@gmail.com
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">☎</div>
+
+                <div>
+                  <span>Phone</span>
+
+                  <a href="tel:+2340000000000"> +234 7031450973 </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">↗</div>
+
+                <div>
+                  <span>Location</span>
+
+                  <p>Nigeria</p>
+                </div>
+              </div>
+
+              <!-- SOCIAL LINKS -->
+
+              <div class="contact-socials">
+                <span>FOLLOW ME</span>
+
+                <div>
+                  <a href="https://github.com/blackjid1" aria-label="GitHub">
+                    GH
+                  </a>
+
+                  <a
+                    href="https://www.linkedin.com/in/babajide-adesoji-baa121406?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                    aria-label="LinkedIn"
+                  >
+                    IN
+                  </a>
+
+                  <a
+                    href="https://www.instagram.com/adesoji839?fqnt=NDM1MjJya3Fwemxt&utm_source=qr"
+                    aria-label="Instagram"
+                  >
+                    IG
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- CONTACT FORM -->
+
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Your Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="What would you like to discuss?"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  placeholder="Tell me about your project..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="contact-btn">
+                Send Message
+                <span>→</span>
+              </button>
+
+              <p
+                class="form-message"
+                id="formMessage"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- BRAND -->
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo"> BLACKJID<span>.</span> </a>
+
+          <p>
+            Full-Stack Developer.
+          </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#resume">Resume</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <!-- SERVICES -->
+        <div class="footer-links">
+          <h3>What I Do</h3>
+
+          <a href="#services"> Frontend Development </a>
+
+          <a href="#services"> Full-Stack Development </a>
+
+
+          <a href="#services"> API Development </a>
+
+          <a href="#services"> Responsive Web Design </a>
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="footer-social">
+          <h3>Let's Connect</h3>
+
+          <p>Have a project or opportunity? Let's talk.</p>
+
+          <div class="footer-social-icons">
+            <a href="https://github.com/blackjid1" aria-label="GitHub"> GH </a>
+
+            <a
+              href="https://www.linkedin.com/in/babajide-adesoji-baa121406?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+              aria-label="LinkedIn"
+            >
+              IN
+            </a>
+
+            <a
+              href="mailto:adesojibabajide2000@gmail.com"
+              aria-label="Email"
+            >
+              @
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER BOTTOM -->
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-container">
+          <p>© 2026 Adesoji babajide. All rights reserved.</p>
+
+          <a href="#home"> Back to top ↑ </a>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+    <script src="typing.js"></script>
+    <script src="darkmode.js"></script>
+  </body>
 </html>
