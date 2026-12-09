@@ -232,73 +232,41 @@ projectCards.forEach((card, index) => {
 });
 
 // =========================================
-// CONTACT FORM — EMAILJS
+// CONTACT FORM — MAILTO
 // =========================================
 
 const contactForm = document.querySelector("#contactForm");
 const formMessage = document.querySelector("#formMessage");
 
 if (contactForm) {
-  const submitButton = contactForm.querySelector('button[type="submit"]');
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
 
-  if (typeof emailjs !== "undefined") {
-    emailjs.init({
-      publicKey: "q5xMGO3qIcAYd4uik",
-    });
-
-    contactForm.addEventListener("submit", async (event) => {
-      event.preventDefault();
-
-      if (submitButton) {
-        submitButton.disabled = true;
-      }
-
-      if (formMessage) {
-        formMessage.textContent = "Sending your message...";
-        formMessage.style.color = "";
-      }
-
-      try {
-        await emailjs.sendForm(
-          "service_36svfyo",
-          "template_su4wuve",
-          contactForm,
-        );
-
-        if (formMessage) {
-          formMessage.textContent =
-            "Thank you! Your message has been sent successfully.";
-          formMessage.style.color = "green";
-        }
-
-        contactForm.reset();
-
-        // Reset focused styles after successful submission
-        contactForm.querySelectorAll("input, textarea").forEach((input) => {
-          input.parentElement.classList.remove("focused");
-        });
-      } catch (error) {
-        console.error("EmailJS sending error:", error);
-
-        if (formMessage) {
-          formMessage.textContent =
-            "Sorry, your message could not be sent. Please try again.";
-          formMessage.style.color = "red";
-        }
-      } finally {
-        if (submitButton) {
-          submitButton.disabled = false;
-        }
-      }
-    });
-  } else {
-    console.error("EmailJS is not loaded. Check your HTML script tags.");
+    const formData = new FormData(contactForm);
+    const name = formData.get("name");
+    const email = formData.get("email");
+    const subject = formData.get("subject");
+    const message = formData.get("message");
+    const body = [
+      `Name: ${name}`,
+      `Email: ${email}`,
+      `Subject: ${subject}`,
+      "",
+      "Message:",
+      message,
+    ].join("\n");
+    const mailtoUrl =
+      `mailto:adesojibabajide2000@gmail.com` +
+      `?subject=${encodeURIComponent(`Portfolio contact: ${subject}`)}` +
+      `&body=${encodeURIComponent(body)}`;
 
     if (formMessage) {
       formMessage.textContent =
-        "The email service could not load. Please refresh and try again.";
+        "Your email app should open with the message ready. Press Send there to submit it.";
     }
-  }
+
+    window.location.href = mailtoUrl;
+  });
 }
 
 // =========================================
